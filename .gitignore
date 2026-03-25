@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# データファイル（大容量・生データ）
+data/raw/
+data/processed/
+
+# Jupyterチェックポイント
+.ipynb_checkpoints/
+
+# Windows metadata
+*.Identifier
+
+# uv
+.python-version

@@ -1,0 +1,12 @@
+[project]
+name = "tama-forest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyter>=1.1.1",
+    "laspy[lazrs]>=2.7.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.3",
+]
