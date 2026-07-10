@@ -12,6 +12,7 @@ wheels/
 # データファイル（大容量・生データ）
 data/raw/
 data/processed/
+data/
 
 # Jupyterチェックポイント
 .ipynb_checkpoints/
